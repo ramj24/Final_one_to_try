@@ -1,0 +1,19 @@
+# @package _global_
+defaults:
+  - star_easy_bd3_block_diffusion
+
+per_device_batch_size: 1
+global_batch_size: 1
+per_device_val_batch_size: 1
+
+trainer:
+  accelerator: gpu
+  devices: 1
+  strategy: auto
+
+predictor:
+  block_size: 4
+  num_steps: 4
+  max_length: 40
+  sampling_method: sample_top_k
+  top: 1

@@ -1,0 +1,7 @@
+_target_: bd3_block_diffusion.datamodule_bd3_block_diffusion.Bd3BlockDiffusionSeq2SeqPredCollator
+input_block_size: ${prompt_size}
+block_size: ${block_size}
+tokenizer: ${global_components:tokenizer}
+noise_schedule: ${global_components:noise_schedule}
+add_bos: output
+add_eos: true

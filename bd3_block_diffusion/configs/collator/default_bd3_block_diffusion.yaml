@@ -1,0 +1,4 @@
+_target_: bd3_block_diffusion.datamodule_bd3_block_diffusion.DefaultBd3BlockDiffusionCollator
+block_size: ${block_size}
+tokenizer: ${global_components:tokenizer}
+noise_schedule: ${global_components:noise_schedule}
